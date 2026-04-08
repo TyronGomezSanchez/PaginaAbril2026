@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <p><input type="number" id="numero1" placeholder="Digite el primer numero"></p>
+    <p><input type="number" id="numero2" placeholder="Digite el segundo numero"></p>
+    <button onclick="sumar(parseInt(document.getElementById('numero1').value), parseInt(document.getElementById('numero2').value))"> + </button><button onclick="restar(parseInt(document.getElementById('numero1').value), parseInt(document.getElementById('numero2').value))"> - </button><button onclick="multiplicar(parseInt(document.getElementById('numero1').value), parseInt(document.getElementById('numero2').value))"> * </button><button onclick="dividir(parseInt(document.getElementById('numero1').value), parseInt(document.getElementById('numero2').value))"> / </button>
+
+    <script>
+
+        function sumar(a,b){
+            alert ("La suma es : " + (a+b));
+            return;
+        }
+
+        function restar(a,b){
+            alert ("La resta es : " + (a-b));
+            return;
+
+        }
+
+        function multiplicar(a,b){
+           alert ("La multiplicacion es : " + (a*b));
+           return;
+        }
+         
+        function dividir(a,b) {
+            alert ("La division es : " + (a/b));
+            
+         }
+
+      
+
+    </script>
+
+</body>
+</html>

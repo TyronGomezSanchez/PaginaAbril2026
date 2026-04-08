@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Ciclo while</h1>
+
+    <script>
+        const CLAVESEGURIDAD = "1234";
+        let clave = prompt("Digite la contraseña: ");
+
+        while (clave != CLAVESEGURIDAD) {
+            alert("Clave incorrecta, intente nuevamente");
+            clave = prompt("Digite la contraseña: ");
+        }
+
+        alert("Contraseña correcta, acceso permitido" + clave);
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="sweetalert2.min.js"></script>
+    <link rel="stylesheet" href="sweetalert2.min.css">
+
+</head>
+
+<body>
+
+    <h1>Condicionales con AND y OR</h1>
+
+    <script>
+
+        let sexo = prompt("Eres Hombre(H) o Mujer(M)?");
+        let edad = prompt("Qué edad tienes?)");
+
+        if (sexo == "H" || edad >= 20)
+            
+    {
+
+Swal.fire({
+    title: 'Success!',
+    text: 'Tienes un 5% de descuento en tu compra',
+    icon: 'success',
+    confirmButtonText: 'Cool'
+})
+
+    }
+
+        else if (sexo == "M" || edad >= 20) 
+            
+        {
+
+Swal.fire({
+    title: 'Success!',
+    text: 'Tienes un 10% de descuento en tu compra',
+    icon: 'success',
+    confirmButtonText: 'Cool'
+})
+        }
+
+        else 
+        {
+           
+Swal.fire({
+    title: 'Error!',
+    text: 'Lo sentimos, no tienes promociones activas',
+    icon: 'error',
+    confirmButtonText: 'Cool'
+})
+        }   
+
+    </script>
+
+</body>
+
+</html>

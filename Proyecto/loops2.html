@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Ciclos for</h1>
+
+    <script>
+        let valorretiro = parseInt(prompt("Ingrese el valor a retirar: $"));
+        const CLAVESEGURIDAD = "1234";
+        let sw = 0;
+
+        for (let veces =  0; veces < 3; veces++){
+            
+            let clave = prompt("Ingrese su clave de seguridad: ");
+
+            if(clave == CLAVESEGURIDAD){
+                alert("Retiro exitoso por valor de: $" + valorretiro);
+                sw = 1;
+                break;
+            
+            }
+            else{
+                alert("Clave incorrecta, intente nuevamente - Intento:" + veces);    
+            }
+           
+        }
+
+        if(sw == 0){
+            alert("Has excedido el número de intentos, tu cuenta ha sido bloqueada");
+        }    
+        
+        
+        console.log("Finalizó el proceso de retiro");
+
+    </script>
+
+
+</body>
+
+</html>

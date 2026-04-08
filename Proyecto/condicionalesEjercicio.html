@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="sweetalert2.min.js"></script>
+    <link rel="stylesheet" href="sweetalert2.min.css">
+
+</head>
+
+<body>
+
+    <h1>Condicionales con AND y OR</h1>
+
+    <script>
+
+        let estudios = prompt("Cual es tu nivel de estudios?");
+        let edad = prompt("Qué edad tienes?");
+
+        // Menor a 40
+
+        if (estudios == "Bachiller" && edad < 40) {
+
+            Swal.fire({
+                title: 'Trabajador Nuevo Regimen!',
+                text: 'Bachiller',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+        }
+
+        else if (estudios == "Tecnico" && edad < 40) {
+
+            Swal.fire({
+                title: 'Trabajador Nuevo Regimen!',
+                text: 'Tecnico',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+        }
+
+        else if (estudios == "Profesional" && edad < 40) {
+
+            Swal.fire({
+                title: 'Trabajador Nuevo Regimen!',
+                text: 'Profesional',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+        }
+
+        // Menor a 40 y mayor a 60
+
+        else if (estudios == "Bachiller" && edad > 40 && edad < 60) {
+
+            Swal.fire({
+                title: 'Trabajador activo!',
+                text: 'Bachiller',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+
+        }
+
+        else if (estudios == "Tecnico" && edad > 40 && edad < 60) {
+
+            Swal.fire({
+                title: 'Trabajador activo!',
+                text: 'Tecnico',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+
+        }
+
+        else if (estudios == "Profesional" && edad > 40 && edad < 60) {
+
+            Swal.fire({
+                title: 'Trabajador activo!',
+                text: 'Profesional',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+
+
+        }
+
+        // Mayor a 60
+
+        else if (estudios == "Bachiller" && edad > 60) {
+
+            Swal.fire({
+                title: 'Pensionado!',
+                text: 'Bachiller',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+        }
+
+         else if (estudios == "Tecnico" && edad > 60) {
+
+            Swal.fire({
+                title: 'Pensionado!',
+                text: 'Tecnico',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+        }
+
+         else if (estudios == "Profesional" && edad > 60) {
+
+            Swal.fire({
+                title: 'Pensionado!',
+                text: 'Profesional',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+        }
+
+        // No existe
+
+        else {
+
+            Swal.fire({
+                title: 'No existe',
+                text: 'No a nacido',
+                icon: 'Work',
+                confirmButtonText: 'Cool'
+            })
+        }
+
+    </script>
+
+</body>
+
+</html>
